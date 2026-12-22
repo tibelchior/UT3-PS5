@@ -63,6 +63,8 @@ some-folder/
 
 Optional home screen art: `art/icon.png` (square) and `art/wallpaper.png` (16:9).
 
+`tools/package-release.sh 1.0.0` packs the title without game files into `dist/`.
+
 ## Install
 
 Copy `dist/PPSA99809` to `/data/homebrew/PPSA99809`. After a rebuild only `eboot.bin` needs to be copied again.
