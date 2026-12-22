@@ -1,0 +1,16 @@
+# Build output, game files and anything copied from a console stay out of the repository
+/dist/
+/work/
+*.bin
+*.log
+*.prx
+/early.txt
+# Editor and tool scratch
+.DS_Store
+.idea/
+.vscode/
+.claude/
+__pycache__/
+*.pyc
+*.orig
+*.rej
